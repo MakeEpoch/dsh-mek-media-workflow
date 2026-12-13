@@ -46,7 +46,7 @@
 | DSH 插件 | `dsh-mek-media-workflow`：根目录的 [`package.json`](package.json) 声明组合包，[`cordis.patch.yml`](cordis.patch.yml) 注册 `media-workflow`；宿主代码在 `dsh/` 和 `host/`，界面源码在 `src/`。 |
 | 通用技能与 CLI | 技能与命令名 `media-workflow`；[`embedded-skill/`](embedded-skill/) 是同一份技能源码，随插件交付，也可以单独打成 `dsh-mek-media-workflow-skill`。 |
 
-插件构建生成 `lib/runtime.js` 和 `lib/client.js`，两份产物随源码提交，使 DSH 从 Git 安装时不必执行构建脚本。修改源码后运行 `npm run build`，并把生成文件随源码提交；`npm run build:check` 检查产物是否最新。Node 要求 `>=22.16`，插件声明 DSH `>=0.2.1-rc.2 <0.3.0`。以目标 profile 解析到的包及技能为准，不要用源码版本号证明当前已安装或已发布。
+插件构建生成 `lib/runtime.js` 和 `lib/client.js`，两份产物随源码提交，使 DSH 从 Git 安装时不必执行构建脚本。修改源码后运行 `npm run build`，并把生成文件随源码提交；`npm run build:check` 检查产物是否最新。Node 要求 `>=22.16`，插件声明 DSH `>=0.2.1-rc.2 <0.4.0-0`。以目标 profile 解析到的包及技能为准，不要用源码版本号证明当前已安装或已发布。
 
 ```sh
 npm ci
